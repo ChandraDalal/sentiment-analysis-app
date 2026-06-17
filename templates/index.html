@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis App</title>
+</head>
+<body>
+    <body>
+
+<div class="container">
+
+<h1>🧠 AI Sentiment Analyzer</h1>
+
+<form action="/predict" method="POST">
+
+<textarea
+name="review"
+placeholder="Type your review here..."
+required></textarea>
+
+<button type="submit">
+Analyze Sentiment
+</button>
+
+</form>
+
+{% if prediction %}
+<div class="result">
+
+{% if prediction == "positive" %}
+😊 Positive
+
+{% elif prediction == "negative" %}
+😞 Negative
+
+{% else %}
+😐 Neutral
+
+{% endif %}
+
+</div>
+{% endif %}
+
+</div>
+
+</body>
+
+    <
+           
+       
+
+</body>
+</html>
